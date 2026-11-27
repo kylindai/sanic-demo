@@ -1,10 +1,10 @@
 {
     "configurations": [
         {
-            "name": "ctp-web app_wss",
+            "name": "app-web app_wss",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/ctp-web.py",
+            "program": "${workspaceFolder}/app-web.py",
             "args": [],
             "console": "integratedTerminal",
             "justMyCode": false
