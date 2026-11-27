@@ -101,12 +101,12 @@ class APScheduler:
         kwargs |= trigger
         return kwargs
 
-    def _start(self, app, loop):
+    def _start(self, app):
         # app.master
         self._scheduler.start()
         logger.info("scheduler started")
 
-    def _shutdown(self, app, loop):
+    def _shutdown(self, app):
         # app.master
         self._scheduler.shutdown()
         logger.info("scheduler shutdown")

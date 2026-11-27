@@ -210,13 +210,13 @@ class SQLAlchemy:
                                                      expire_on_commit=False)
             return engine
 
-    async def _connect_db(self, app, loop):
+    async def _connect_db(self, app):
         if app.ctx.db_engine:
             self._connected = True
             # await app.ctx.db_engine.connect()
             logger.info("db connected")
 
-    async def _disconnect_db(self, app, loop):
+    async def _disconnect_db(self, app):
         if app.ctx.db_engine:
             await app.ctx.db_engine.dispose()
             self._connected = False
