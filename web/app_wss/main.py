@@ -60,6 +60,5 @@ async def server_setup(app):
     app.config.JOB_CONFIG = job_config
     scheduler.init_app(app)
 
-
     # blueprint
     app.blueprint(tester.bp)
